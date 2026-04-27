@@ -10,6 +10,7 @@ load_dotenv()
 # java -cp languagetool-server.jar org.languagetool.server.HTTPServer --port 8081 --allow-origin "*" (from Zip File)
 # API_URL = "http://localhost:8081/v2/check"
 
+# in Streamlit env file paste this -> API_URL="https://karkavelraja-languagetool.hf.space/v2/check"
 API_URL = os.environ["API_URL"]
 
 def check_text(text, lang_code):
